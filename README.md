@@ -1,7 +1,7 @@
 <div align="center">
 
 # ⚡ João Lucas ⚡
-### **Backend Developer | Java & Spring Boot**
+### **Backend Developer | Java & Spring Boot** | QA Enginner
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2800&pause=600&color=7B68EE&center=true&vCenter=true&width=560&lines=Building+Robust+APIs;Java+%26+Spring+Boot+Developer;Information+Systems+Student+2026;Clean+Code+%26+Scalability" />
 
