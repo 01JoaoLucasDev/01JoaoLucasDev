@@ -15,10 +15,11 @@
 ## 👨‍💻 Sobre mim
 
 Estudante de **Sistemas de Informação** com base técnica pelo **SENAI**. Focado no ecossistema **Java**, transformando lógica de negócio em APIs eficientes e seguras.
+Atualmente em transição para a area de Qualidade de Software, utilizando das minhas habilidades tecnicas para alavancar em testes manuais e automação.
 
 
-* ⚙️ Especialista em desenvolvimento de APIs RESTful com **Spring Boot**.
-* 🧠 Aplicando conceitos de **SOLID**, **Clean Code** e **Arquitetura em Camadas**.
+*  Desenvolvimento de APIs RESTful com **Spring Boot**.
+*  Garantindo a qualidade de sistemas end - to - end.
 
 ---
 
@@ -26,6 +27,7 @@ Estudante de **Sistemas de Informação** com base técnica pelo **SENAI**. Foca
 
 * **Graduação:** Sistemas de Informação - IFMG —  2026.
 * **Técnico:** Desenvolvimento de Sistemas — SENAI (Concluído).
+* **Estagio:** Quality Assurance - Drogaria Araujo
   
 ---
 
